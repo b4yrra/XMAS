@@ -5,13 +5,69 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>XMAS</title>
     <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div class="snow-container" id="snowContainer"></div>
 
-    <div class="home">
+    <div class="home" id="homePage">
       <div class="btn-wrapper">
-        <button class="btn"><span>CLICK ME</span></button>
+        <button class="btn" onclick="showChristmasPage()">
+          <span>CLICK ME</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="christmas-page" id="christmasPage">
+      <div class="container">
+        <header>
+          <div class="snow">❄</div>
+          <h1>Зул сарын мэнд !</h1>
+          <p class="subtitle">Хайрт шавь нараас нь!</p>
+        </header>
+
+        <div class="greeting-cards">
+          <div class="card" onclick="wiggle(this)">
+            <div class="card-icon">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <h3>Эрхэм багш нарт</h3>
+            <p>
+              Тэвчээртэй байж, маш ойлгомжтой, сонирхолтойгоор зааж өгсөнд
+              үнэхээр их баярлалаа. HTML, CSS, JavaScript-ийг сурахыг та нарын
+              ачаар улам сонирхолтой, хөгжилтэй болсон. Ид шид дүүрэн Зул сарын
+              баярын мэнд хүргэе!
+            </p>
+          </div>
+
+          <div class="card" onclick="wiggle(this)">
+            <div class="card-icon"><i class="fa-solid fa-user"></i></div>
+            <h3>Ангийнхандаа</h3>
+            <p>
+              Гайхалтай код бичдэг ангийнхандаа! Та нарын Зул сарын баяр
+              bug-гүй, console error-гүй, аз жаргалаар дүүрэн байх болтугай 2025
+              онд semicolon хэзээ ч мартагдахгүй, код чинь үргэлж compile
+              хийгдэж байг!
+            </p>
+          </div>
+
+          <div class="card" onclick="wiggle(this)">
+            <div class="card-icon"><i class="fa-solid fa-computer"></i></div>
+            <h3>Бидний сурсан зүйлс</h3>
+            <p>
+              Бид хамтдаа код бичиж, алдаагаа засч, олон амжилтад хүрч, HTML-ийн
+              tag-уудаас эхлээд CSS-ийн ид шид, JavaScript-ийн хүч чадал хүртэл
+              бүгдийг суралцсан сайхан аялалын эхлэлийг тавицагаая.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
     <script src="./script.js"></script>
